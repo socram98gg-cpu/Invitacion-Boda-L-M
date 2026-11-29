@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El significado · Laura &amp; Marcos</title>
+<meta name="description" content="El significado de nuestro matrimonio delante de Dios: un reflejo del evangelio de Cristo y su iglesia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0a1730; --night-2:#0c1e3c; --deep:#102a4f;
+  --ink:#eef6ff; --muted:#a7bcd4; --silver:#d5e1ee;
+  --serif:'Cinzel',Georgia,serif;
+  --display:'Playfair Display','Cormorant Garamond',Georgia,serif;
+  --body:'Cormorant Garamond',Georgia,serif;
+  --sans:'Jost',system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--night)}
+body{
+  margin:0;font-family:var(--sans);background:var(--night);color:var(--ink);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+
+/* ===== FONDO SIMPLE ===== */
+.page-bg{
+  position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(120% 80% at 50% 0%, #1c4272 0%, #122c52 45%, #0a1730 100%);
+}
+.page-bg::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,
+    rgba(10,23,48,.15) 0%,
+    rgba(12,30,60,.35) 50%,
+    rgba(10,23,48,.65) 100%);
+}
+.page-bg .stars{position:absolute;inset:0;overflow:hidden}
+.page-bg .stars span{
+  position:absolute;border-radius:50%;background:#fff;
+  box-shadow:0 0 4px rgba(255,255,255,.7);
+  animation:twinkle var(--dur,5s) ease-in-out infinite;
+  animation-delay:var(--delay,0s);
+  opacity:.5;
+}
+.page-bg .stars span.big{
+  box-shadow:0 0 8px rgba(220,235,255,.9), 0 0 18px rgba(180,210,255,.5);
+}
+.page-bg .stars span.warm{background:#fff6e6;box-shadow:0 0 6px rgba(255,240,210,.8)}
+@keyframes twinkle{
+  0%{opacity:.2;transform:scale(.85)}
+  35%{opacity:.9;transform:scale(1.15)}
+  55%{opacity:.4;transform:scale(.95)}
+  75%{opacity:1;transform:scale(1.2)}
+  100%{opacity:.25;transform:scale(.9)}
+}
+
+.main{position:relative;z-index:1}
+
+/* ===== CABECERA ===== */
+.meaning-head{
+  min-height:62svh;display:grid;place-items:center;text-align:center;
+  padding:clamp(4rem,10vh,7rem) 1.25rem 2rem;position:relative;
+}
+.meaning-head .wrap{max-width:880px;display:grid;gap:1rem;justify-items:center}
+.kicker{
+  margin:0;font-family:var(--sans);font-size:.72rem;letter-spacing:.48em;
+  text-transform:uppercase;color:#b7cadd;
+}
+.meaning-head h1{
+  margin:0;font-family:var(--display);font-weight:500;
+  font-size:clamp(2.3rem,7.5vw,4.2rem);line-height:1.1;letter-spacing:.02em;
+  background-image:linear-gradient(178deg,#ffffff 0%,#f4f9ff 30%,#cfe0f0 62%,#eef6ff 85%,#b9cee3 100%);
+  -webkit-background-clip:text;background-clip:text;
+  color:transparent;-webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 1px 0 rgba(255,255,255,.5))
+         drop-shadow(0 2px 1px rgba(70,100,135,.45))
+         drop-shadow(0 16px 30px rgba(0,0,0,.5));
+}
+.rule{
+  position:relative;width:140px;height:1px;margin-top:.4rem;
+  background:linear-gradient(90deg,transparent,rgba(213,225,238,.85),transparent);
+}
+.rule::after{
+  content:"";position:absolute;left:50%;top:50%;width:5px;height:5px;
+  transform:translate(-50%,-50%) rotate(45deg);
+  background:#d5e1ee;opacity:.8;
+}
+
+/* ===== CUERPO DEL TEXTO ===== */
+.essay{
+  width:min(760px,90vw);margin:0 auto;
+  padding:clamp(1.5rem,5vh,3rem) 0 clamp(4rem,10vh,6rem);
+  display:grid;gap:clamp(1.4rem,3.2vh,2rem);
+}
+
+.verse{
+  margin:0;padding:clamp(1.4rem,4vw,2rem) clamp(1.2rem,4vw,2.2rem);
+  border-left:2px solid rgba(213,225,238,.55);
+  background:linear-gradient(170deg,rgba(255,255,255,.06),rgba(255,255,255,.02));
+  border-radius:0 10px 10px 0;
+  font-family:var(--body);font-style:italic;
+  font-size:clamp(1.15rem,2.8vw,1.45rem);line-height:1.75;
+  color:#e8f1fb;
+}
+.verse cite{
+  display:block;margin-top:.9rem;font-style:normal;
+  font-family:var(--sans);font-size:.66rem;letter-spacing:.32em;
+  text-transform:uppercase;color:#a7bcd4;
+}
+
+.essay p{
+  margin:0;font-family:var(--body);
+  font-size:clamp(1.08rem,2.4vw,1.24rem);line-height:1.9;
+  color:#d3e2f1;
+}
+.essay p strong{color:#f2f8ff;font-weight:500}
+
+/* Separador ornamental entre bloques */
+.divider{
+  display:flex;align-items:center;justify-content:center;gap:.9rem;
+  margin:clamp(.4rem,1.5vh,.8rem) 0;
+  color:#a7bcd4;
+}
+.divider::before,
+.divider::after{
+  content:"";flex:1;height:1px;max-width:120px;
+  background:linear-gradient(90deg,transparent,rgba(213,225,238,.55),transparent);
+}
+.divider span{
+  font-family:var(--serif);font-size:.9rem;letter-spacing:.3em;
+  opacity:.8;
+}
+
+/* Remate intermedio: "Y TODO ESTO APUNTA A OTRA REALIDAD" */
+.midpoint{
+  margin:clamp(.8rem,2.5vh,1.4rem) 0;text-align:center;
+  font-family:var(--display);font-weight:500;
+  font-size:clamp(1.15rem,3.2vw,1.55rem);line-height:1.4;
+  letter-spacing:.18em;text-transform:uppercase;
+  color:#f2f8ff;
+  text-shadow:0 1px 0 rgba(255,255,255,.25),0 12px 28px rgba(0,0,0,.45);
+}
+
+/* Cierre final */
+.closing{
+  margin:clamp(1.2rem,3vh,2rem) 0 0;text-align:center;
+  font-family:var(--display);font-weight:500;
+  font-size:clamp(1.4rem,4vw,2rem);line-height:1.4;letter-spacing:.02em;
+  color:#f2f8ff;
+  text-shadow:0 1px 0 rgba(255,255,255,.25),0 12px 28px rgba(0,0,0,.45);
+}
+.closing .final-line{
+  display:block;margin-top:.6rem;
+  font-family:var(--sans);font-weight:400;
+  font-size:clamp(.75rem,2vw,.9rem);letter-spacing:.42em;
+  text-transform:uppercase;color:#c4d6e8;
+  text-shadow:none;
+}
+
+/* Aparición al hacer scroll */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity 1s ease,transform 1s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ===== PIE ===== */
+.meaning-foot{
+  padding:3rem 1rem 4rem;text-align:center;
+  border-top:1px solid rgba(213,225,238,.14);
+  background:rgba(6,14,30,.55);backdrop-filter:blur(2px);
+}
+.meaning-foot .mono{font-family:var(--display);font-size:1.1rem;letter-spacing:.24em;color:#dbe7f3}
+.meaning-foot p{margin:.85rem 0 0;font-family:var(--sans);font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:#8ba1b8}
+.back{
+  display:inline-block;margin-top:1.4rem;font-family:var(--sans);
+  font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;
+  color:#dbe7f3;text-decoration:none;border-bottom:1px solid rgba(213,225,238,.4);
+  padding-bottom:.25em;transition:.3s;
+}
+.back:hover{color:#fff;border-color:#fff}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms !important;transition-duration:.01ms !important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<main class="main">
+
+  <div class="page-bg" aria-hidden="true">
+    <div class="stars" id="starsMeaning"></div>
+  </div>
+
+  <!-- CABECERA -->
+  <header class="meaning-head">
+    <div class="wrap">
+      <p class="kicker">Capítulo I · El significado</p>
+      <h1>Un pacto que apunta a algo mayor</h1>
+      <div class="rule" aria-hidden="true"></div>
+    </div>
+  </header>
+
+  <!-- TEXTO -->
+  <article class="essay">
+
+    <blockquote class="verse reveal">
+      «Por eso dejará el hombre a su padre y a su madre, se unirá a su mujer
+      y los dos llegarán a ser uno solo». Esto es un misterio profundo;
+      yo me refiero a Cristo y a la iglesia.
+      <cite>Efesios 5:31-32 (NVI)</cite>
+    </blockquote>
+
+    <div class="divider reveal" aria-hidden="true"><span>· · ·</span></div>
+
+    <p class="reveal">
+      Símbolos, sombras, parábolas. Algunas cosas apuntan a otra realidad.
+      Los corazones y flores representan el amor, las firmas representan promesas,
+      los adornos representan celebración y el matrimonio representa el evangelio de Cristo.
+    </p>
+
+    <p class="reveal">
+      «Este misterio es profundo», dice Pablo, «y yo me refiero a Cristo y a la iglesia».
+    </p>
+
+    <p class="reveal">
+      Así que la boda comienza con un novio esperando al frente. Él ha conquistado
+      el corazón de su novia, la desea y la quiere para sí; ahora solo tiene que esperar.
+      Y cuando finalmente ella entra, todos los presentes se ponen de pie y contemplan
+      su belleza y su vestido impecable: puro, blanco y sin mancha.
+    </p>
+
+    <p class="reveal">
+      Ella es presentada ante él y ambos declaran su fidelidad incondicional. Se toman
+      de las manos y hacen promesas de permanecer juntos, de cuidarse y pertenecerse
+      mutuamente, en las buenas y en las malas, renunciando a cualquier otra persona
+      hasta que la muerte los separe.
+    </p>
+
+    <p class="reveal">
+      Intercambian anillos, señales de las promesas del pacto que acaban de hacerse.
+      Firman sus nombres y hacen oficial su unión. Luego, cuando la ceremonia concluye,
+      salen juntos, unidos como uno solo: todo lo que él tiene ahora le pertenece a ella,
+      y todo lo que ella tiene le pertenece a él.
+    </p>
+
+    <p class="reveal">
+      Todos celebran compartiendo un brindis. Más tarde, expresarán su unión mediante
+      la intimidad física y compartirán todos sus bienes. Ella incluso en algunos lugares
+      adopta uno de los apellidos de su esposo. Dos se han convertido en uno.
+    </p>
+
+    <p class="midpoint reveal">
+      Y todo esto apunta a otra realidad
+    </p>
+
+    <p class="reveal">
+      Jesús ha preparado a su pueblo para sí mismo. Su muerte por nuestros pecados nos ha
+      hecho hermosos, puros, blancos e intachables. Hemos sido entregados a él y a nadie más.
+      Nos hacemos promesas mutuamente: «Nunca te dejaré ni te abandonaré», dice Jesús,
+      tanto en las buenas como en las malas, tanto en la abundancia como en la escasez.
+      Y nosotros le respondemos: «Renunciaré a todos los demás dioses y te seré fiel
+      mientras ambos vivamos».
+    </p>
+
+    <p class="reveal">
+      Hay un intercambio de regalos: Dios nos da su Espíritu como garantía del pacto.
+      Hay una declaración legal: Dios dice que somos justos ante sus ojos. Y caminamos
+      juntos, unidos como uno solo. Todo lo que él tiene —su amor, su poder y su bondad—
+      llega a ser nuestro; y todo lo que nosotros tenemos —nuestro pecado, nuestra vergüenza
+      y nuestro pasado— llega a ser suyo.
+    </p>
+
+    <p class="reveal">
+      Todos celebran con una comida: pan y vino. Expresamos nuestra unión mediante el
+      bautismo en agua. Le damos acceso a todas nuestras posesiones. Incluso adoptamos
+      su nombre y su identidad: somos cristianos.
+    </p>
+
+    <p class="closing reveal">
+      Dos se han convertido en uno.
+      <span class="final-line">Y todo esto apunta a esa realidad</span>
+    </p>
+
+  </article>
+
+  <footer class="meaning-foot">
+    <div class="mono">L &amp; M</div>
+    <p>Un pacto bajo el mismo cielo</p>
+    <a class="back" href="index.html">← Volver a la invitación</a>
+  </footer>
+
+</main>
+
+<script>
+/* Estrellas suaves */
+function paintStars(box, count, maxSize = 1.6){
+  if(!box) return;
+  const isSmall = window.matchMedia('(max-width:700px)').matches;
+  const n = isSmall ? Math.floor(count * 0.6) : count;
+  const frag = document.createDocumentFragment();
+  for(let i=0;i<n;i++){
+    const s = document.createElement('span');
+    const size = (Math.random()*maxSize + 0.6).toFixed(2);
+    s.style.left = (Math.random()*100).toFixed(2) + '%';
+    s.style.top  = (Math.random()*100).toFixed(2) + '%';
+    s.style.width = size+'px';
+    s.style.height = size+'px';
+    s.style.setProperty('--dur', (Math.random()*4+3).toFixed(2)+'s');
+    s.style.setProperty('--delay', (Math.random()*6).toFixed(2)+'s');
+    if(Math.random()<0.12) s.classList.add('big');
+    if(Math.random()<0.2) s.classList.add('warm');
+    frag.appendChild(s);
+  }
+  box.appendChild(frag);
+}
+paintStars(document.getElementById('starsMeaning'), 60);
+
+/* Aparición al hacer scroll */
+const io = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add('in');
+      io.unobserve(entry.target);
+    }
+  });
+}, { threshold:.12 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
