@@ -26,28 +26,17 @@ body{
 img{max-width:100%;display:block}
 
 /* ===== FONDO LIGERO: color entero ===== */
+/* Fondo fijo simple, igual que en la galería */
 .page-bg{
   position:fixed;inset:0;z-index:0;pointer-events:none;
-  background:#0e2347;            /* azul noche entero, más ligero */
+  background:radial-gradient(120% 80% at 50% 0%, #1c4272 0%, #122c52 45%, #0a1730 100%);
 }
-.page-bg .stars{position:absolute;inset:0;overflow:hidden}
-.page-bg .stars span{
-  position:absolute;border-radius:50%;background:#fff;
-  box-shadow:0 0 4px rgba(255,255,255,.7);
-  animation:twinkle var(--dur,5s) ease-in-out infinite;
-  animation-delay:var(--delay,0s);
-  opacity:.5;
-}
-.page-bg .stars span.big{
-  box-shadow:0 0 8px rgba(220,235,255,.9), 0 0 18px rgba(180,210,255,.5);
-}
-.page-bg .stars span.warm{background:#fff6e6;box-shadow:0 0 6px rgba(255,240,210,.8)}
-@keyframes twinkle{
-  0%{opacity:.2;transform:scale(.85)}
-  35%{opacity:.9;transform:scale(1.15)}
-  55%{opacity:.4;transform:scale(.95)}
-  75%{opacity:1;transform:scale(1.2)}
-  100%{opacity:.25;transform:scale(.9)}
+.page-bg::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,
+    rgba(10,23,48,.15) 0%,
+    rgba(12,30,60,.35) 50%,
+    rgba(10,23,48,.65) 100%);
 }
 
 .main{position:relative;z-index:1}
@@ -175,9 +164,7 @@ img{max-width:100%;display:block}
 
 <main class="main">
 
-  <div class="page-bg" aria-hidden="true">
-    <div class="stars" id="starsMeaning"></div>
-  </div>
+<div class="page-bg" aria-hidden="true"></div>
 
   <!-- CABECERA (solo título y línea) -->
   <header class="meaning-head">
