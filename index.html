@@ -340,29 +340,24 @@ body.revealed .hero .fade{opacity:1;transform:none}
 .hero .fade:nth-child(7){transition-delay:.7s}
 .hero .fade:nth-child(8){transition-delay:.8s}
 
-.eyebrow{
-  margin:0;font-family:var(--sans);
-  font-size:.78rem;letter-spacing:.5em;
-  text-transform:uppercase;color:#c4d6e8;
-}
 .names{
-  font-family:'Playfair Display', 'Cormorant Garamond', Georgia, serif;
-  font-weight:500;
-  font-size:clamp(3rem, 11vw, 6.5rem);
+  margin:0;
+  font-family:'Cormorant Garamond', Georgia, serif;
+  font-weight:400;
+  font-size:clamp(2.6rem, 9vw, 5.2rem);
   line-height:1.05;
-  letter-spacing:.02em;
+  letter-spacing:.04em;
+  white-space:nowrap;
 }
 .names .amp{
   font-family:'Cormorant Garamond', Georgia, serif;
   font-style:italic;
-  font-weight:500;
-  font-size:.72em;
-  padding:0 .14em;
+  font-weight:400;
+  font-size:.78em;
+  padding:0 .12em;
   color:#e6eef7;
-}.invite{
-  margin:0;font-family:var(--body);font-style:italic;
-  font-size:clamp(.98rem,2.3vw,1.16rem);color:#cfdff0;letter-spacing:.02em;
 }
+   
 .rule{
   position:relative;width:140px;height:1px;
   background:linear-gradient(90deg,transparent,rgba(213,225,238,.85),transparent);
@@ -372,16 +367,26 @@ body.revealed .hero .fade{opacity:1;transform:none}
   transform:translate(-50%,-50%) rotate(45deg);
   background:#d5e1ee;opacity:.8;
 }
-.date{margin:0;font-family:var(--body);font-size:clamp(1.2rem,3vw,1.55rem);letter-spacing:.02em}
-.place{margin:0;font-family:var(--sans);font-size:.82rem;letter-spacing:.28em;text-transform:uppercase;color:#b7cadd}
+   
+.eyebrow{
+  margin:0;font-family:var(--sans);
+  font-size:.9rem;letter-spacing:.5em;
+  text-transform:uppercase;color:#c4d6e8;
+}
 
-.countdown{display:flex;gap:clamp(1rem,4vw,2.6rem);margin-top:.35rem}
-.countdown div{display:grid;gap:.35rem;justify-items:center}
+.invite{
+  margin:0;font-family:var(--body);font-style:italic;
+  font-size:clamp(1.2rem,3vw,1.5rem);color:#cfdff0;letter-spacing:.02em;
+}
+
+.date{margin:0;font-family:var(--body);font-size:clamp(1.4rem,3.4vw,1.85rem);letter-spacing:.02em}
+.place{margin:0;font-family:var(--sans);font-size:.95rem;letter-spacing:.3em;text-transform:uppercase;color:#b7cadd}
+
 .countdown span{
-  font-family:var(--serif);font-size:clamp(1.5rem,5.5vw,2.5rem);line-height:1;
+  font-family:var(--serif);font-size:clamp(1.9rem,6.5vw,3rem);line-height:1;
 }
 .countdown small{
-  font-family:var(--sans);font-size:.6rem;letter-spacing:.34em;
+  font-family:var(--sans);font-size:.72rem;letter-spacing:.34em;
   text-transform:uppercase;color:#a7bcd4;
 }
 
@@ -500,6 +505,20 @@ footer p{margin:.85rem 0 0;font-family:var(--sans);font-size:.66rem;letter-spaci
 .tiny{margin:0;font-family:var(--sans);font-size:.66rem;color:#93a8bd}
 .rsvp-thanks p{margin:0;font-family:var(--body);font-size:1.12rem;line-height:1.72;color:#e2eefa}
 
+   .scroll-cue{
+  position:absolute;left:50%;bottom:2.2rem;transform:translateX(-50%);
+  z-index:4;pointer-events:none;
+  width:22px;height:22px;
+  border-right:2px solid rgba(235,244,252,.85);
+  border-bottom:2px solid rgba(235,244,252,.85);
+  transform:translateX(-50%) rotate(45deg);
+  animation:scrollBob 1.8s ease-in-out infinite;
+  filter:drop-shadow(0 2px 4px rgba(0,0,0,.4));
+}
+@keyframes scrollBob{
+  0%,100%{transform:translate(-50%,0) rotate(45deg);opacity:.5}
+  50%{transform:translate(-50%,8px) rotate(45deg);opacity:1}
+}
 /* =========================================================
    RESPONSIVE Y ACCESIBILIDAD
    ========================================================= */
@@ -554,7 +573,7 @@ footer p{margin:.85rem 0 0;font-family:var(--sans);font-size:.66rem;letter-spaci
   </div>
 
   <!-- HERO -->
-  <section class="hero" id="hero">
+  <section class="hero" id="hero"> <div class="scroll-cue" aria-hidden="true"></div>
     <div class="stars" id="starsHero" aria-hidden="true"></div>
 
     <div class="wrap">
@@ -578,51 +597,35 @@ footer p{margin:.85rem 0 0;font-family:var(--sans);font-size:.66rem;letter-spaci
     </div>
   </section>
 
-  <!-- EL SENTIDO DEL DÍA -->
-  <section class="block">
-    <div class="wrap reveal">
-      <p class="eyebrow">El sentido de este día</p>
-      <h2 class="emboss">Un pacto bajo el mismo cielo</h2>
-      <p class="prose">
-        No nos casamos solo para celebrar nuestro amor, sino para reflejar uno mayor.
-        Como escribió Tim Keller, el matrimonio existe para mostrar el amor fiel de Cristo
-        por su iglesia; y como dice John Piper, es la exhibición del pacto entre Cristo y su pueblo.
-        Por eso este día no es nuestro, sino suyo: queremos que, al vernos, se vea un destello
-        del evangelio.
-      </p>
-
-      <div class="cards">
-        <a class="card" href="significado.html">
-          <span class="label">Capítulo I</span>
-          <h3>El significado</h3>
-          <p>Lo que la Biblia enseña sobre el matrimonio y por qué lo vivimos como un reflejo del amor de Dios.</p>
-          <span class="go">Leer →</span>
-        </a>
-        <a class="card" href="nuestra-historia.html">
-          <span class="label">Capítulo II</span>
-          <h3>Nuestra historia</h3>
-          <p>Momentos del día a día, fotos y pensamientos que nos han traído hasta aquí.</p>
-          <span class="go">Ver galería →</span>
-        </a>
-      </div>
+<!-- ACCESOS A LAS PÁGINAS SECUNDARIAS -->
+<section class="block">
+  <div class="wrap reveal">
+    <div class="cards">
+      <a class="card" href="significado.html">
+        <h3>El significado de este día</h3>
+        <span class="go">Leer →</span>
+      </a>
+      <a class="card" href="nuestra-historia.html">
+        <h3>Ver galería</h3>
+      </a>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- VERSÍCULO -->
-  <section class="block">
-    <div class="wrap reveal">
-      <p class="eyebrow">Nuestro versículo</p>
-      <blockquote class="quote">
-        «Bendice, alma mía, a Jehová, y no olvides ninguno de sus beneficios.»
-        <cite>Salmos 103:2</cite>
-      </blockquote>
-    </div>
-  </section>
+<!-- VERSÍCULO -->
+<section class="block">
+  <div class="wrap reveal">
+    <blockquote class="quote">
+      «Bendice, alma mía, a Jehová, y no olvides ninguno de sus beneficios.»
+      <cite>Salmos 103:2</cite>
+    </blockquote>
+  </div>
+</section>
 
-  <footer>
-    <div class="mono">L &amp; M</div>
-    <p>Un pacto bajo el mismo cielo</p>
-  </footer>
+<footer>
+  <div class="mono">L &amp; M</div>
+  <p>Un pacto que mira al cielo</p>
+</footer>
 </main>
 
 <!-- ===================== CONFIRMACIÓN (RSVP) ===================== -->
