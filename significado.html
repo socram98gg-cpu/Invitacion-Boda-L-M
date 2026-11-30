@@ -28,7 +28,7 @@ img{max-width:100%;display:block}
 /* ===== FONDO LIGERO: color entero ===== */
 /* Fondo fijo simple, igual que en la galería */
 .page-bg{
-  position:fixed;inset:0;z-index:0;pointer-events:none;
+  position:fixed;inset:0;z-index:-1;pointer-events:none;
   background:radial-gradient(120% 80% at 50% 0%, #1c4272 0%, #122c52 45%, #0a1730 100%);
 }
 .page-bg::after{
@@ -265,28 +265,6 @@ img{max-width:100%;display:block}
 </main>
 
 <script>
-/* Estrellas suaves (menos densidad para aligerar) */
-function paintStars(box, count, maxSize = 1.6){
-  if(!box) return;
-  const isSmall = window.matchMedia('(max-width:700px)').matches;
-  const n = isSmall ? Math.floor(count * 0.6) : count;
-  const frag = document.createDocumentFragment();
-  for(let i=0;i<n;i++){
-    const s = document.createElement('span');
-    const size = (Math.random()*maxSize + 0.6).toFixed(2);
-    s.style.left = (Math.random()*100).toFixed(2) + '%';
-    s.style.top  = (Math.random()*100).toFixed(2) + '%';
-    s.style.width = size+'px';
-    s.style.height = size+'px';
-    s.style.setProperty('--dur', (Math.random()*4+3).toFixed(2)+'s');
-    s.style.setProperty('--delay', (Math.random()*6).toFixed(2)+'s');
-    if(Math.random()<0.12) s.classList.add('big');
-    if(Math.random()<0.2) s.classList.add('warm');
-    frag.appendChild(s);
-  }
-  box.appendChild(frag);
-}
-paintStars(document.getElementById('starsMeaning'), 40);
 
 </script>
 </body>
