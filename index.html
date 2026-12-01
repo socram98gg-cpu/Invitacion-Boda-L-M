@@ -4,11 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Laura &amp; Marcos · Nuestra Boda</title>
-<meta name="description" content="Invitación de boda de Laura & Marcos. Un pacto bajo el mismo cielo.">
+<meta name="description" content="Invitación de boda de Laura & Marcos. Un pacto que mira al cielo.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-   
 <style>
 /* =========================================================
    PALETA Y TIPOGRAFÍA
@@ -46,9 +45,6 @@ img{max-width:100%;display:block}
 }
 
 /* =========================================================
-   PORTADA: LA CARTA
-   ========================================================= */
-/* =========================================================
    PORTADA: LA CARTA AZUL CELESTE CON SELLO PLATEADO
    ========================================================= */
 .intro{
@@ -58,7 +54,6 @@ img{max-width:100%;display:block}
 }
 .intro.gone{opacity:0;pointer-events:none}
 
-/* La carta ocupa casi toda la pantalla */
 .letter{
   position:relative;z-index:2;
   width:min(92vw, 640px);
@@ -67,20 +62,16 @@ img{max-width:100%;display:block}
   perspective-origin:50% 45%;
 }
 
-/* Hoja de papel azul celeste con textura de lino */
 .paper{
   position:absolute;top:0;height:100%;width:200%;
   background:
-    /* brillo suave arriba */
     radial-gradient(120% 70% at 50% 8%,rgba(255,255,255,.85),rgba(255,255,255,0) 60%),
-    /* base azul celeste */
     linear-gradient(168deg,#e9f4fe 0%,#dcecfb 28%,#cfe4f7 60%,#c4dcf3 100%);
   box-shadow:
     inset 0 0 80px rgba(90,130,175,.18),
     inset 0 0 0 1px rgba(255,255,255,.6);
 }
 
-/* Textura de lino + grano muy fino */
 .paper::before{
   content:"";position:absolute;inset:0;pointer-events:none;
   background-image:
@@ -91,24 +82,18 @@ img{max-width:100%;display:block}
   opacity:.55;mix-blend-mode:multiply;
 }
 
-/* Marcas de agua: iniciales, esquinas y estrellitas incrustadas */
 .paper::after{
   content:"";position:absolute;inset:0;pointer-events:none;
   background-image:
-    /* marca de agua central con L&M */
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 600'%3E%3Cg fill='none' stroke='%237aa0c4' stroke-width='1.2' opacity='0.18'%3E%3Ccircle cx='200' cy='300' r='95'/%3E%3Ccircle cx='200' cy='300' r='78'/%3E%3Ctext x='200' y='312' text-anchor='middle' font-family='Cinzel, serif' font-size='34' fill='%237aa0c4' stroke='none' opacity='0.55'%3EL%26M%3C/text%3E%3C/g%3E%3C/svg%3E"),
-    /* marco ornamental doble con rombos en las esquinas */
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 600'%3E%3Cg fill='none' stroke='%2389a9c9' stroke-width='1.1' opacity='0.55'%3E%3Crect x='18' y='18' width='364' height='564' rx='4'/%3E%3Crect x='26' y='26' width='348' height='548' rx='2'/%3E%3Cpath d='M18 60 Q18 18 60 18' stroke-width='1.4'/%3E%3Cpath d='M382 60 Q382 18 340 18' stroke-width='1.4'/%3E%3Cpath d='M18 540 Q18 582 60 582' stroke-width='1.4'/%3E%3Cpath d='M382 540 Q382 582 340 582' stroke-width='1.4'/%3E%3C/g%3E%3Cg fill='%23a9c2da' opacity='0.7'%3E%3Cpath d='M200 12 l6 6 -6 6 -6 -6z'/%3E%3Cpath d='M200 576 l6 6 -6 6 -6 -6z'/%3E%3Cpath d='M12 300 l6 6 -6 6 -6 -6z'/%3E%3Cpath d='M388 300 l6 6 -6 6 -6 -6z'/%3E%3C/g%3E%3C/svg%3E"),
-    /* estrellas de 4 puntas (doradas y plateadas) */
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 600'%3E%3Cg opacity='0.75'%3E%3Cpath fill='%23b58a3c' d='M80 90 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3z'/%3E%3Cpath fill='%23a8b9cc' d='M320 120 l2 7 7 2 -7 2 -2 7 -2 -7 -7 -2 7 -2z'/%3E%3Cpath fill='%23b58a3c' d='M300 470 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z'/%3E%3Cpath fill='%23a8b9cc' d='M95 500 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z'/%3E%3Cpath fill='%23b58a3c' d='M70 250 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z'/%3E%3Cpath fill='%23a8b9cc' d='M330 300 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z'/%3E%3C/g%3E%3C/svg%3E"),
-    /* detalles tribales/geométricos en las esquinas y borde inferior */
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 600'%3E%3Cg fill='none' stroke='%237d9cbb' stroke-width='0.9' opacity='0.5'%3E%3Cpath d='M30 70 q30 0 30 30 q0 22 -22 22'/%3E%3Cpath d='M370 70 q-30 0 -30 30 q0 22 22 22'/%3E%3Cpath d='M30 530 q30 0 30 -30 q0 -22 -22 -22'/%3E%3Cpath d='M370 530 q-30 0 -30 -30 q0 -22 22 -22'/%3E%3Cpath d='M180 570 q20 -10 40 0 q20 10 40 0'/%3E%3Cpath d='M180 30 q20 10 40 0 q20 -10 40 0'/%3E%3C/g%3E%3Cg fill='%23a9c2da' opacity='0.55'%3E%3Ccircle cx='200' cy='40' r='2.2'/%3E%3Ccircle cx='200' cy='560' r='2.2'/%3E%3C/g%3E%3C/svg%3E");
   background-repeat:no-repeat;
   background-position:center center, center center, center center, center center;
   background-size:100% 100%, 100% 100%, 100% 100%, 100% 100%;
 }
 
-/* Hojas (mitades) — ahora se abren como un libro */
 .leaf{
   position:absolute;top:0;height:100%;width:50%;overflow:hidden;z-index:2;
   backface-visibility:hidden;will-change:transform;
@@ -124,7 +109,6 @@ img{max-width:100%;display:block}
 .leaf-l .paper{left:0}
 .leaf-r .paper{right:0}
 
-/* Pliegue central */
 .letter::after{
   content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;z-index:3;pointer-events:none;
   transform:translateX(-50%);
@@ -133,7 +117,6 @@ img{max-width:100%;display:block}
 }
 .intro.opening .letter::after{opacity:0}
 
-/* Sombra propia del sello */
 .seal-shadow{
   position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
   width:170px;height:170px;border-radius:50%;z-index:3;pointer-events:none;
@@ -142,7 +125,6 @@ img{max-width:100%;display:block}
 }
 .intro.opening .seal-shadow{opacity:0}
 
-/* ---------- SELLO PLATEADO PULIDO ---------- */
 .seal{
   position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
   width:170px;height:170px;padding:0;border:none;background:none;
@@ -159,14 +141,11 @@ img{max-width:100%;display:block}
 .intro.opening .seal-r{transform:translate(65%,12%) rotate(18deg);opacity:0}
 .intro.opening .seal{pointer-events:none}
 
-/* Cara metálica: conic-gradient = reflejo pulido */
 .seal-face{
   position:absolute;top:0;height:100%;width:200%;border-radius:50%;
   display:grid;place-items:center;overflow:hidden;
   background:
-    /* reflejo del brillo superior (luz blanca) */
     radial-gradient(circle at 32% 22%, #ffffff 0%, #eef3f8 12%, rgba(255,255,255,0) 40%),
-    /* cromo pulido: franjas de claro/oscuro que simulan metal girando */
     conic-gradient(from 210deg at 50% 50%,
       #6f8298 0deg,
       #b9c8d7 35deg,
@@ -179,7 +158,6 @@ img{max-width:100%;display:block}
       #b3c2d2 290deg,
       #7f92a8 330deg,
       #6f8298 360deg),
-    /* base metálica */
     radial-gradient(circle at 50% 50%, #c9d5e2 0%, #8ea1b6 60%, #5f7288 100%);
   box-shadow:
     inset 0 3px 8px rgba(255,255,255,.85),
@@ -189,7 +167,6 @@ img{max-width:100%;display:block}
 .seal-l .seal-face{left:0}
 .seal-r .seal-face{right:0}
 
-/* Anillo interior punteado (grabado en el metal) */
 .seal-face::before{
   content:"";position:absolute;inset:14px;border-radius:50%;
   border:1px dashed rgba(40,60,85,.55);
@@ -197,17 +174,15 @@ img{max-width:100%;display:block}
     inset 0 0 0 1px rgba(255,255,255,.35),
     0 0 0 1px rgba(255,255,255,.25);
 }
-/* Micro-textura metálica (rayas finísimas) */
 .seal-face::after{
   content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;
   background-image:repeating-conic-gradient(from 0deg,rgba(255,255,255,.06) 0deg 2deg,rgba(0,0,0,.06) 2deg 4deg);
   mix-blend-mode:overlay;opacity:.6;
 }
 
-/* Monograma grabado en el metal */
 .monogram{
   position:relative;z-index:1;
-  font-family:'Cormorant Garamond', Georgia, serif;  /* serif fina, elegante */
+  font-family:'Cormorant Garamond', Georgia, serif;
   font-weight:500;
   font-size:2.6rem;
   letter-spacing:.08em;
@@ -228,19 +203,15 @@ img{max-width:100%;display:block}
   text-shadow:
     0 1px 0 rgba(255,255,255,.9),
     0 -1px 1px rgba(20,35,55,.55);
-}/* Brillo extra al pasar el ratón */
-.seal:hover .seal-face{
-  animation:shine 3.5s linear infinite;
 }
+
+.seal:hover .seal-face{animation:shine 3.5s linear infinite}
 @keyframes shine{
   from{background-position:0 0,0 0,0 0}
   to{background-position:0 0,0 0,0 0}
 }
-.seal:hover{
-  filter:drop-shadow(0 0 22px rgba(220,235,250,.55));
-}
+.seal:hover{filter:drop-shadow(0 0 22px rgba(220,235,250,.55))}
 
-/* Luz cegadora al abrir */
 .glow{
   position:absolute;left:50%;top:50%;width:150vmax;height:150vmax;border-radius:50%;
   transform:translate(-50%,-50%) scale(.02);opacity:0;z-index:5;pointer-events:none;
@@ -263,8 +234,8 @@ img{max-width:100%;display:block}
   position:absolute;bottom:6vh;left:0;right:0;margin:0;text-align:center;z-index:7;
   font-family:var(--sans);font-size:.9rem;letter-spacing:.4em;
   text-transform:uppercase;
-  color:#0a1730;                       /* azul noche: contrasta con el azul cielo */
-  background:rgba(255,255,255,.85);    /* pastilla blanca para asegurar legibilidad */
+  color:#0a1730;
+  background:rgba(255,255,255,.85);
   display:inline-block;
   padding:.55em 1.4em;
   border-radius:999px;
@@ -273,9 +244,8 @@ img{max-width:100%;display:block}
   transition:opacity .4s ease;
 }
 .hint.off{opacity:0}
-@keyframes pulse{0%,100%{opacity:.55;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}/* =========================================================
+@keyframes pulse{0%,100%{opacity:.55;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}
 
-   /* Flecha apuntando hacia el sello (hacia arriba) */
 .hint::before{
   content:"";
   position:absolute;left:50%;top:-14px;transform:translateX(-50%);
@@ -290,6 +260,8 @@ img{max-width:100%;display:block}
   0%,100%{transform:translate(-50%,0)}
   50%{transform:translate(-50%,-6px)}
 }
+
+/* =========================================================
    FONDO CONTINUO (foto fija debajo de TODA la página)
    ========================================================= */
 .main{position:relative;z-index:1}
@@ -303,7 +275,6 @@ img{max-width:100%;display:block}
   transform:scale(1.05);
   will-change:transform;
 }
-/* Velo global: mantiene legibilidad y da cohesión de cielo continuo */
 .page-bg::after{
   content:"";position:absolute;inset:0;
   background:linear-gradient(180deg,
@@ -313,7 +284,7 @@ img{max-width:100%;display:block}
 }
 
 /* =========================================================
-   HERO (transparente, deja ver el fondo continuo)
+   HERO
    ========================================================= */
 .hero{
   position:relative;min-height:100svh;display:grid;place-items:center;
@@ -357,7 +328,7 @@ body.revealed .hero .fade{opacity:1;transform:none}
   padding:0 .12em;
   color:#e6eef7;
 }
-   
+
 .rule{
   position:relative;width:140px;height:1px;
   background:linear-gradient(90deg,transparent,rgba(213,225,238,.85),transparent);
@@ -367,7 +338,7 @@ body.revealed .hero .fade{opacity:1;transform:none}
   transform:translate(-50%,-50%) rotate(45deg);
   background:#d5e1ee;opacity:.8;
 }
-   
+
 .eyebrow{
   margin:0;font-family:var(--sans);
   font-size:.9rem;letter-spacing:.5em;
@@ -392,21 +363,8 @@ body.revealed .hero .fade{opacity:1;transform:none}
   text-transform:uppercase;color:#a7bcd4;
 }
 
-.btn{
-  font-family:var(--sans);font-size:.7rem;letter-spacing:.24em;
-  text-transform:uppercase;padding:1em 2.2em;border-radius:999px;
-  cursor:pointer;border:1px solid transparent;transition:.3s ease;
-}
-.btn.solid{
-  background:linear-gradient(180deg,#fbfdff,#dbe7f3);color:#12253e;
-  box-shadow:0 12px 30px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.9);
-}
-.btn.solid:hover{transform:translateY(-2px);box-shadow:0 18px 38px rgba(0,0,0,.46),inset 0 1px 0 rgba(255,255,255,.9)}
-.btn.ghost{background:transparent;border-color:rgba(213,225,238,.5);color:var(--ink)}
-.btn.ghost:hover{border-color:rgba(235,244,252,.9);background:rgba(255,255,255,.06)}
-
 /* =========================================================
-   SECCIONES (transparentes, fondo continuo detrás)
+   SECCIONES
    ========================================================= */
 .block{
   position:relative;padding:clamp(4rem,10vh,7rem) 0;
@@ -418,10 +376,6 @@ body.revealed .hero .fade{opacity:1;transform:none}
 h2{
   margin:0;font-family:var(--serif);font-weight:400;
   font-size:clamp(1.45rem,4vw,2.15rem);letter-spacing:.06em;
-}
-.prose{
-  margin:0;max-width:60ch;font-family:var(--body);
-  font-size:clamp(1.02rem,2.2vw,1.18rem);line-height:1.88;color:#c6d8ea;
 }
 
 .cards{
@@ -439,12 +393,7 @@ h2{
   transform:translateY(-4px);border-color:rgba(225,236,247,.48);
   background:linear-gradient(170deg,rgba(255,255,255,.1),rgba(255,255,255,.025));
 }
-.card .label{
-  font-family:var(--sans);font-size:.6rem;letter-spacing:.36em;
-  text-transform:uppercase;color:#a7bcd4;
-}
 .card h3{margin:0;font-family:var(--serif);font-weight:400;font-size:1.22rem;letter-spacing:.05em}
-.card p{margin:0;font-family:var(--body);font-size:1rem;line-height:1.72;color:#b6c9dc}
 .card .go{font-family:var(--sans);font-size:.66rem;letter-spacing:.26em;text-transform:uppercase;color:#e6eef7}
 
 .quote{
@@ -470,44 +419,8 @@ footer p{margin:.85rem 0 0;font-family:var(--sans);font-size:.66rem;letter-spaci
 .reveal{opacity:0;transform:translateY(26px);transition:opacity 1s ease,transform 1s ease}
 .reveal.in{opacity:1;transform:none}
 
-/* =========================================================
-   CONFIRMACIÓN (RSVP)
-   ========================================================= */
-.modal{
-  position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:1.25rem;
-  background:rgba(6,14,30,.82);backdrop-filter:blur(6px);
-  opacity:0;pointer-events:none;transition:opacity .3s ease;
-}
-.modal.open{opacity:1;pointer-events:auto}
-.modal-card{
-  position:relative;width:min(480px,100%);padding:clamp(1.6rem,4vw,2.4rem);
-  border:1px solid rgba(213,225,238,.25);border-radius:12px;
-  background:linear-gradient(170deg,#153a68,#0d2246);
-  box-shadow:0 30px 70px rgba(0,0,0,.58);display:grid;gap:1.1rem;
-}
-.modal-card h2{font-size:clamp(1.3rem,4vw,1.7rem);line-height:1.32}
-.modal-card .label{
-  margin:0;font-family:var(--sans);font-size:.6rem;
-  letter-spacing:.38em;text-transform:uppercase;color:#a7bcd4;
-}
-.modal-close{
-  position:absolute;top:.55rem;right:.9rem;background:none;border:none;
-  color:#93a8bd;font-size:1.5rem;line-height:1;cursor:pointer;transition:color .2s;
-}
-.modal-close:hover{color:#eef6ff}
-.rsvp-choice{display:grid;gap:.7rem}
-.rsvp-form{display:grid;gap:.6rem}
-.rsvp-form label{font-family:var(--sans);font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:#a7bcd4}
-.rsvp-form input{
-  width:100%;padding:.9em 1em;border-radius:8px;
-  border:1px solid rgba(213,225,238,.35);background:rgba(255,255,255,.07);
-  color:var(--ink);font-family:var(--sans);font-size:.95rem;
-}
-.rsvp-form input:focus{outline:none;border-color:#dbe7f3;box-shadow:0 0 0 3px rgba(219,231,243,.15)}
-.tiny{margin:0;font-family:var(--sans);font-size:.66rem;color:#93a8bd}
-.rsvp-thanks p{margin:0;font-family:var(--body);font-size:1.12rem;line-height:1.72;color:#e2eefa}
-
-   .scroll-cue{
+/* Flecha de scroll */
+.scroll-cue{
   position:absolute;left:50%;bottom:2.2rem;transform:translateX(-50%);
   z-index:4;pointer-events:none;
   width:22px;height:22px;
@@ -521,6 +434,7 @@ footer p{margin:.85rem 0 0;font-family:var(--sans);font-size:.66rem;letter-spaci
   0%,100%{transform:translate(-50%,0) rotate(45deg);opacity:.5}
   50%{transform:translate(-50%,8px) rotate(45deg);opacity:1}
 }
+
 /* =========================================================
    RESPONSIVE Y ACCESIBILIDAD
    ========================================================= */
@@ -561,13 +475,11 @@ footer p{margin:.85rem 0 0;font-family:var(--sans);font-size:.66rem;letter-spaci
   <p class="hint" id="hint">Presiona el sello</p>
 </div>
 
-
 <!-- ===================== CONTENIDO PRINCIPAL ===================== -->
 <main class="main">
 
-  <!-- FONDO CONTINUO: foto fija debajo de toda la página -->
+  <!-- FONDO CONTINUO -->
   <div class="page-bg" aria-hidden="true">
-    <!-- ⚠️ Ajusta la ruta/nombre si tu foto está en una carpeta o con otra extensión -->
     <img id="heroImg"
          src="IMG_5593.JPG"
          alt=""
@@ -575,7 +487,8 @@ footer p{margin:.85rem 0 0;font-family:var(--sans);font-size:.66rem;letter-spaci
   </div>
 
   <!-- HERO -->
-  <section class="hero" id="hero"> <div class="scroll-cue" aria-hidden="true"></div>
+  <section class="hero" id="hero">
+    <div class="scroll-cue" aria-hidden="true"></div>
     <div class="stars" id="starsHero" aria-hidden="true"></div>
 
     <div class="wrap">
@@ -594,67 +507,39 @@ footer p{margin:.85rem 0 0;font-family:var(--sans);font-size:.66rem;letter-spaci
         <div><span class="emboss" id="cd-m">--</span><small>Minutos</small></div>
         <div><span class="emboss" id="cd-s">--</span><small>Segundos</small></div>
       </div>
-
-      <button class="btn solid fade" id="openRsvp" type="button">Confirmar asistencia</button>
     </div>
   </section>
 
-<!-- ACCESOS A LAS PÁGINAS SECUNDARIAS -->
-<section class="block">
-  <div class="wrap reveal">
-    <div class="cards">
-      <a class="card" href="significado.html">
-        <h3>El significado de este día</h3>
-        <span class="go">Leer →</span>
-      </a>
-      <a class="card" href="nuestra-historia.html">
-        <h3>Ver galería</h3>
-      </a>
+  <!-- ACCESOS A LAS PÁGINAS SECUNDARIAS -->
+  <section class="block">
+    <div class="wrap reveal">
+      <div class="cards">
+        <a class="card" href="significado.html">
+          <h3>El significado de este día</h3>
+          <span class="go">Leer →</span>
+        </a>
+        <a class="card" href="nuestra-historia.html">
+          <h3>Ver galería</h3>
+        </a>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- VERSÍCULO -->
-<section class="block">
-  <div class="wrap reveal">
-    <blockquote class="quote">
-      «Bendice, alma mía, a Jehová, y no olvides ninguno de sus beneficios.»
-      <cite>Salmos 103:2</cite>
-    </blockquote>
-  </div>
-</section>
+  <!-- VERSÍCULO -->
+  <section class="block">
+    <div class="wrap reveal">
+      <blockquote class="quote">
+        «Bendice, alma mía, a Jehová, y no olvides ninguno de sus beneficios.»
+        <cite>Salmos 103:2</cite>
+      </blockquote>
+    </div>
+  </section>
 
-<footer>
-  <div class="mono">L &amp; M</div>
-  <p>Un pacto que mira al cielo</p>
-</footer>
+  <footer>
+    <div class="mono">L &amp; M</div>
+    <p>Un pacto que mira al cielo</p>
+  </footer>
 </main>
-
-<!-- ===================== CONFIRMACIÓN (RSVP) ===================== -->
-<div class="modal" id="rsvp" aria-hidden="true">
-  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="rsvpTitle">
-    <button class="modal-close" id="rsvpClose" type="button" aria-label="Cerrar">×</button>
-    <p class="label">Confirmación</p>
-    <h2 id="rsvpTitle">¿Nos acompañarás en este día?</h2>
-
-    <div class="rsvp-choice" id="rsvpChoice">
-      <button class="btn solid" type="button" data-answer="si">Sí, asistiré</button>
-      <button class="btn ghost" type="button" data-answer="no">No podré asistir</button>
-    </div>
-
-    <form class="rsvp-form" id="rsvpForm" hidden>
-      <label for="rsvpName">Tu nombre completo</label>
-      <input id="rsvpName" name="name" type="text" maxlength="80"
-             autocomplete="name" placeholder="Nombre y apellido" required>
-      <button class="btn solid" type="submit">Enviar confirmación</button>
-      <p class="tiny">Tu respuesta se guarda en este dispositivo.</p>
-    </form>
-
-    <div class="rsvp-thanks" id="rsvpThanks" hidden>
-      <p id="thanksText"></p>
-    </div>
-  </div>
-</div>
 
 <script>
 /* =========================================================
@@ -663,7 +548,7 @@ footer p{margin:.85rem 0 0;font-family:var(--sans);font-size:.66rem;letter-spaci
 const WEDDING_DATE = new Date('2026-12-08T10:00:00-05:00').getTime();
 
 /* =========================================================
-   2. ESTRELLAS VIVAS (variedad, color, destello y ritmo)
+   2. ESTRELLAS
    ========================================================= */
 function paintStars(box, count, maxSize = 2.2){
   if(!box) return;
@@ -731,9 +616,7 @@ tickCountdown();
 setInterval(tickCountdown, 1000);
 
 /* =========================================================
-   5. PARALAJE MUY SUTIL DEL FONDO FIJO
-      (la imagen ya está a scale 1.05; aquí ampliamos un poco
-       más para evitar huecos al desplazar)
+   5. PARALAJE SUTIL DEL FONDO FIJO
    ========================================================= */
 const heroImg = document.getElementById('heroImg');
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -756,78 +639,7 @@ if(heroImg && !reduceMotion){
 }
 
 /* =========================================================
-   6. CONFIRMACIÓN (RSVP)
-   ========================================================= */
-const modal      = document.getElementById('rsvp');
-const rsvpChoice = document.getElementById('rsvpChoice');
-const rsvpForm   = document.getElementById('rsvpForm');
-const rsvpThanks = document.getElementById('rsvpThanks');
-const thanksText = document.getElementById('thanksText');
-const nameInput  = document.getElementById('rsvpName');
-
-function showThanks(answer, name){
-  rsvpChoice.hidden = true;
-  rsvpForm.hidden   = true;
-  rsvpThanks.hidden = false;
-  thanksText.textContent = answer === 'si'
-    ? '¡Gracias, ' + name + '! Nos alegra muchísimo contar contigo.'
-    : 'Gracias por avisarnos. Te tendremos presente en nuestras oraciones.';
-}
-
-function openModal(){
-  const saved = JSON.parse(localStorage.getItem('lm-rsvp') || 'null');
-  if(saved){
-    rsvpChoice.hidden = true;
-    rsvpForm.hidden   = true;
-    rsvpThanks.hidden = false;
-    showThanks(saved.answer, saved.name);
-  }else{
-    rsvpChoice.hidden = false;
-    rsvpForm.hidden   = true;
-    rsvpThanks.hidden = true;
-  }
-  modal.classList.add('open');
-  modal.setAttribute('aria-hidden', 'false');
-  document.body.classList.add('locked');
-}
-
-function closeModal(){
-  modal.classList.remove('open');
-  modal.setAttribute('aria-hidden', 'true');
-  document.body.classList.remove('locked');
-}
-
-document.getElementById('openRsvp').addEventListener('click', openModal);
-document.getElementById('rsvpClose').addEventListener('click', closeModal);
-modal.addEventListener('click', e => { if(e.target === modal) closeModal(); });
-document.addEventListener('keydown', e => {
-  if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
-});
-
-rsvpChoice.querySelectorAll('.btn').forEach(btn => {
-  btn.addEventListener('click', () => {
-    const answer = btn.dataset.answer;
-    if(answer === 'no'){
-      localStorage.setItem('lm-rsvp', JSON.stringify({ answer:'no', name:'' }));
-      showThanks('no');
-    }else{
-      rsvpChoice.hidden = true;
-      rsvpForm.hidden   = false;
-      nameInput.focus();
-    }
-  });
-});
-
-rsvpForm.addEventListener('submit', e => {
-  e.preventDefault();
-  const name = nameInput.value.trim();
-  if(!name) return;
-  localStorage.setItem('lm-rsvp', JSON.stringify({ answer:'si', name }));
-  showThanks('si', name);
-});
-
-/* =========================================================
-   7. APARICIÓN AL HACER SCROLL
+   6. APARICIÓN AL HACER SCROLL
    ========================================================= */
 const io = new IntersectionObserver(entries => {
   entries.forEach(entry => {
