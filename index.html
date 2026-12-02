@@ -28,6 +28,9 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;background:var(--night)}
 body{
+   <audio id="bgMusic" loop preload="auto">
+  <source src="Arpa.mp3" type="audio/mpeg">
+</audio>
   margin:0;font-family:var(--sans);background:var(--night);color:var(--ink);
   -webkit-font-smoothing:antialiased;
 }
@@ -579,10 +582,17 @@ paintStars(document.getElementById('starsHero'),  isSmall ? 35 : 70, 2.4);
 const intro = document.getElementById('intro');
 const seal  = document.getElementById('seal');
 const hint  = document.getElementById('hint');
+const bgMusic = document.getElementById('bgMusic');
 
 document.body.classList.add('locked');
 
 seal.addEventListener('click', () => {
+  /* Música: arranca al pulsar el sello (gesto del usuario) */
+  if(bgMusic){
+    bgMusic.volume = 0.45;
+    bgMusic.play().catch(err => console.warn('No se pudo reproducir:', err));
+  }
+
   intro.classList.add('opening');
   hint.classList.add('off');
 
