@@ -533,10 +533,10 @@ footer p{margin:.85rem 0 0;font-family:var(--sans);font-size:.66rem;letter-spaci
   <section class="block">
     <div class="wrap reveal">
       <div class="cards">
-        <a class="card" href="significado.html">
-          <h3>El significado de este día</h3>
-          <span class="go">Leer →</span>
-        </a>
+      <a class="card" href="significado.html" id="goSignificado">
+  <h3>El significado de este día</h3>
+  <span class="go">Leer →</span>
+</a>
         <a class="card" href="nuestra-historia.html">
           <h3>Ver galería</h3>
         </a>
@@ -677,6 +677,12 @@ const io = new IntersectionObserver(entries => {
 }, { threshold:.15 });
 
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+   const goSignificado = document.getElementById('goSignificado');
+if(goSignificado){
+  goSignificado.addEventListener('click', () => {
+    try{ sessionStorage.setItem('lm-music-intent', '1'); }catch(e){}
+  });
+}
 </script>
 </body>
 </html>
