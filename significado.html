@@ -169,6 +169,10 @@ img{max-width:100%;display:block}
 </head>
 <body>
 
+<audio id="bgMusic" loop preload="auto">
+  <source src="Arpa_comprimido.mp3" type="audio/mpeg">
+</audio>
+
 <main class="main">
 
 <div class="page-bg" aria-hidden="true"></div>
@@ -273,7 +277,22 @@ img{max-width:100%;display:block}
 </main>
 
 <script>
+const bgMusic = document.getElementById('bgMusic');
 
+/* Solo intenta reproducir si el usuario llegó desde el index
+   (es decir, hubo un gesto previo en el mismo sitio). */
+let intent = null;
+try{ intent = sessionStorage.getItem('lm-music-intent'); }catch(e){}
+
+if(bgMusic && intent === '1'){
+  bgMusic.volume = 0.9;
+  const p = bgMusic.play();
+  if(p && p.catch){
+    p.catch(err => console.warn('No se pudo reproducir automáticamente:', err));
+  }
+  /* Limpiamos la marca para que no suene si recarga la página */
+  try{ sessionStorage.removeItem('lm-music-intent'); }catch(e){}
+}
 </script>
 </body>
 </html>
